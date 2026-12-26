@@ -1,0 +1,5 @@
+node_modules/
+dist/
+*.tsbuildinfo
+*.pt
+__pycache__/

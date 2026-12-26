@@ -49,5 +49,5 @@ Pojęcia: `CONTEXT.md`. Decyzje o inferencji i hostingu: `docs/adr/`.
 ## Kolejność prac
 1. Eksport modelu do ONNX i minimalna strona z workerem, która mierzy czas inferencji na laptopie autora (WebGPU, wejście 640). Cel: co najmniej 15 inferencji/s. Zrobione 2026-12-26: fp32 10–14/s, fp16 14–16/s, czyli bez zapasu.
 2. Jeśli wynik jest za słaby, najpierw zmiana rozdzielczości wejścia w tym pliku. Zrobione 2026-12-26: wejście 512 z fp16 daje 17–18/s na sztucznym wideo.
-3. Interfejs i logika.
+3. Interfejs i logika. Zrobione 2026-12-26.
 4. CI i wdrożenie. Przed merge'em do `main` autor ręcznie sprawdza lokalny build produkcyjny, także w wariancie WASM.
